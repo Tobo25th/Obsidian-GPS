@@ -1,0 +1,263 @@
+{
+  "main": {
+    "id": "04f417c879610b83",
+    "type": "split",
+    "children": [
+      {
+        "id": "554afba74f02ccee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "745b7d74a6032ae4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gestión de Proyectos/Clase 9  Planificación Temporal      24-4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clase 9  Planificación Temporal      24-4"
+            }
+          },
+          {
+            "id": "1c446e11e7f3ab8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gestión de Proyectos/Clase 12 JAVADOC 19-05.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clase 12 JAVADOC 19-05"
+            }
+          },
+          {
+            "id": "6259a488c22e722a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gestión de Proyectos/Métricas OO 26-5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Métricas OO 26-5"
+            }
+          },
+          {
+            "id": "2f58d97998f5c03c",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Sin título 1.base",
+                "viewName": "Tabla"
+              },
+              "icon": "lucide-table",
+              "title": "Sin título 1"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "76d958f34f3b1e53",
+    "type": "split",
+    "children": [
+      {
+        "id": "91d3a465646415ab",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01ff0340cb077e81",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "42497f3223461cd3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "925e05515379376c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 298.5
+  },
+  "right": {
+    "id": "aad33eac4028c721",
+    "type": "split",
+    "children": [
+      {
+        "id": "774f0461be26c367",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e31ceba5c76a58c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "19e39a01bd771166",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "355b14fa565f4351",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1a65c3f706dcc5ed",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "fd5583bfcca2962d",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2f58d97998f5c03c",
+  "lastOpenFiles": [
+    "Sin título.base",
+    "Sin título 1.base",
+    "Gestión de Proyectos/Clase 1 Ingeniería de Software.md",
+    "Gestión de Proyectos/Clase 13 29-05.md",
+    "Gestión de Proyectos/Métricas OO 26-5.md",
+    "Gestión de Proyectos/Clase 12 JAVADOC 19-05.md",
+    "Gestión de Proyectos/Clase 9  Planificación Temporal      24-4.md",
+    "Gestión de Proyectos/Evolución y Crisis.md",
+    "Gestión de Proyectos/Clase 11 Estilos De Programación 05-05.md",
+    "Sin título.md",
+    "Gestión de Proyectos/Gestión de Proyectos con SCRUM.md",
+    "Gestión de Proyectos/Clase 8 Estimación Ágil 17-04.md",
+    "Evolución y Crisis.md",
+    "Gestión de Proyectos/Clase 6 ESTIMACIÓN - 10-04.md",
+    "Gestión de Proyectos/Clase 5 Marco de trabajo ágil 07-10.md",
+    "Gestión de Proyectos/Clase 4 El Personal.md",
+    "Gestión de Proyectos/Clase 7  Estimación del esfuerzo 14-4.md",
+    "Gestión de Proyectos/Preguntas SCRUM.md",
+    "Gestión de Proyectos/Clase 3.md",
+    "Gestión de Proyectos/Clase 2.md",
+    "Pasted image 20260406104452.png",
+    "Pasted image 20260406104455.png",
+    "Sin título.canvas",
+    "().md",
+    "Product Owner.md",
+    "Gestión de  con SCRUM] Product Owner.md",
+    "Sin nombre",
+    "Gestión de Proyectos/Welcome.md",
+    "Gestión de Proyectos/Pasted image 20250407154619.png",
+    "Project Manager/Aportes del PM.md",
+    "Project Manager/Construir un Equipo.md",
+    "Project Manager/Centrarse en el cliente.md",
+    "Project Manager",
+    "Gestión de Proyectos",
+    "Untitled.canvas"
+  ]
+}

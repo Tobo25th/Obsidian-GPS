@@ -1,0 +1,5 @@
+### Feedback de tus respuestas
+
+- **Sobre la Pregunta 1 (Cambio de mercado)**: ¡Exacto! El pilar de la **Adaptación** es fundamental. Sin embargo, técnicamente, si el cambio es tan radical que el objetivo del Sprint actual deja de tener sentido, el **Product Owner** tiene la potestad de **cancelar el Sprint**. No se trata de meter cambios a mitad del ciclo (lo que causaría caos), sino de reevaluar y reiniciar si es necesario para no perder dinero en algo que ya no sirve.
+    
+- **Sobre la Pregunta 2 (Evitar el caos legacy)**: Revisar el backlog ayuda a saber _qué_ hacer, pero para evitar que el código se "pudra", la clave es la **Definición de Hecho (Definition of Done)**. Un buen equipo se asegura de que cada incremento tenga calidad técnica, pruebas y refactorización; si solo corres para entregar, generas **deuda técnica**, que es el ingrediente principal de los sistemas heredados imposibles de mantener
